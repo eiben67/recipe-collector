@@ -1,0 +1,15 @@
+# IDE-k
+.idea/
+.vscode/
+*.iml
+
+# Frontend
+node_modules/
+dist/
+
+# Backend
+target/
+
+# Rendszerfájlok, naplók
+.DS_Store
+*.log
